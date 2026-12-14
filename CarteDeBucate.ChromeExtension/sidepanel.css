@@ -1,0 +1,194 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+body {
+    padding: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.side-panel-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.side-panel-icon {
+    width: 48px;
+    height: 48px;
+    flex: none;
+}
+
+.side-panel-header h2 {
+    margin: 0 0 4px;
+}
+
+.side-panel-description {
+    margin: 0;
+    color: #555;
+    line-height: 1.35;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+button {
+    font: inherit;
+    font-size: 14px;
+    padding: 7px 11px;
+    border: 1px solid #666;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #eee;
+}
+
+button:focus-visible {
+    outline: 3px solid #2457a7;
+    outline-offset: 2px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+#printButton {
+    background: #2457a7;
+    border-color: #2457a7;
+    color: #fff;
+}
+
+#printButton:hover {
+    background: #193f7d;
+}
+
+#saveButton {
+    background: #28713d;
+    border-color: #28713d;
+    color: #fff;
+}
+
+#saveButton:hover:not(:disabled) {
+    background: #1d552d;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#result h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+#result h4 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+#result ul,
+#result ol {
+    padding-left: 24px;
+}
+
+#result li {
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+#result img {
+    display: block;
+    max-width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    margin: 12px 0;
+}
+
+#result a {
+    overflow-wrap: anywhere;
+}
+
+.extraction-status,
+.save-status {
+    margin: 12px 0 0;
+    padding: 12px 14px;
+    background: #eef4ff;
+    border: 1px solid #2457a7;
+    border-radius: 4px;
+}
+
+.extraction-status:empty,
+.save-status:empty {
+    display: none;
+}
+
+.extraction-status.success,
+.save-status.success {
+    background: #edf8f0;
+    border-color: #28713d;
+    color: #174524;
+}
+
+.extraction-status.error,
+.save-status.error {
+    background: #fff0f0;
+    border-color: #a40000;
+    color: #710000;
+}
+
+.save-status.warning {
+    background: #fff8e1;
+    border-color: #b8860b;
+    color: #5f4300;
+}
+
+.auth-section {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: #fff8e1;
+    border: 1px solid #b8860b;
+    border-radius: 6px;
+}
+
+.auth-section[hidden] {
+    display: none;
+}
+
+#authMessage {
+    flex: 1;
+}
+
+@media (max-width: 320px) {
+    .side-panel-header,
+    .auth-section {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .controls button,
+    .auth-section button {
+        width: 100%;
+    }
+}

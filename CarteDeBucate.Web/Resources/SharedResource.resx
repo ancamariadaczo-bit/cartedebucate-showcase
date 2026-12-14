@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Site_Title" xml:space="preserve"><value>Carte de bucate</value></data>
+  <data name="Public_HowItWorks" xml:space="preserve"><value>Cum funcționează</value></data>
+  <data name="Public_Capabilities" xml:space="preserve"><value>Ce poți face?</value></data>
+  <data name="Public_About" xml:space="preserve"><value>Despre</value></data>
+  <data name="Auth_Login" xml:space="preserve"><value>Autentificare</value></data>
+  <data name="Auth_LoginAction" xml:space="preserve"><value>Autentifică-te</value></data>
+  <data name="Auth_Register" xml:space="preserve"><value>Creează cont</value></data>
+  <data name="Auth_Email" xml:space="preserve"><value>Adresă de e-mail</value></data>
+  <data name="Auth_Password" xml:space="preserve"><value>Parolă</value></data>
+  <data name="Auth_ConfirmPassword" xml:space="preserve"><value>Confirmă parola</value></data>
+  <data name="Auth_ShowPassword" xml:space="preserve"><value>Arată parola</value></data>
+  <data name="Auth_HidePassword" xml:space="preserve"><value>Ascunde parola</value></data>
+  <data name="Auth_Submitting" xml:space="preserve"><value>Se trimite…</value></data>
+  <data name="Auth_InvalidCredentials" xml:space="preserve"><value>Numele de utilizator sau parola sunt incorecte.</value></data>
+  <data name="Auth_SessionInvalidationFailed" xml:space="preserve"><value>Nu am putut deconecta toate sesiunile. Încearcă din nou.</value></data>
+  <data name="Login_Description" xml:space="preserve"><value>Autentifică-te pentru a continua către colecția ta de rețete.</value></data>
+  <data name="Login_Prompt" xml:space="preserve"><value>Nu ai încă un cont?</value></data>
+  <data name="Register_Description" xml:space="preserve"><value>Creează-ți contul și începe să-ți organizezi rețetele într-un singur loc.</value></data>
+  <data name="Register_PasswordRequirement" xml:space="preserve"><value>Parola trebuie să aibă cel puțin 12 caractere.</value></data>
+  <data name="Register_Prompt" xml:space="preserve"><value>Ai deja un cont?</value></data>
+  <data name="Register_CheckEmail_Title" xml:space="preserve"><value>Verifică-ți e-mailul</value></data>
+  <data name="Register_CheckEmail_Description" xml:space="preserve"><value>Dacă adresa poate fi înregistrată, vei primi un mesaj cu pașii pentru confirmarea contului.</value></data>
+  <data name="Register_CheckEmail_Help" xml:space="preserve"><value>Mesajul poate ajunge în câteva minute. Verifică și folderul de mesaje nedorite.</value></data>
+  <data name="VerifyEmail_Title" xml:space="preserve"><value>Confirmă adresa de e-mail</value></data>
+  <data name="VerifyEmail_Description" xml:space="preserve"><value>Confirmă adresa de e-mail pentru a activa contul.</value></data>
+  <data name="VerifyEmail_Action" xml:space="preserve"><value>Confirmă adresa</value></data>
+  <data name="VerifyEmail_Success_Title" xml:space="preserve"><value>Adresa a fost confirmată</value></data>
+  <data name="VerifyEmail_Success_Description" xml:space="preserve"><value>Contul tău este activ. Acum te poți autentifica.</value></data>
+  <data name="VerifyEmail_Invalid_Title" xml:space="preserve"><value>Link de confirmare invalid</value></data>
+  <data name="VerifyEmail_Invalid_Description" xml:space="preserve"><value>Acest link de confirmare nu este valid sau a fost deja folosit.</value></data>
+  <data name="VerifyEmail_Expired_Title" xml:space="preserve"><value>Link de confirmare expirat</value></data>
+  <data name="VerifyEmail_Expired_Description" xml:space="preserve"><value>Acest link de confirmare a expirat. Poți solicita un mesaj nou.</value></data>
+  <data name="ResendVerification_Title" xml:space="preserve"><value>Trimite din nou e-mailul de confirmare</value></data>
+  <data name="ResendVerification_Description" xml:space="preserve"><value>Introdu adresa de e-mail. Dacă există un cont care așteaptă confirmarea, vom trimite un mesaj nou.</value></data>
+  <data name="ResendVerification_Action" xml:space="preserve"><value>Trimite e-mailul</value></data>
+  <data name="ResendVerification_Sent_Title" xml:space="preserve"><value>Verifică-ți e-mailul</value></data>
+  <data name="ResendVerification_Sent_Description" xml:space="preserve"><value>Dacă această adresă are un cont care așteaptă confirmarea, va fi trimis un mesaj nou.</value></data>
+  <data name="Public_MetaDescription" xml:space="preserve"><value>Organizează toate rețetele tale într-o singură carte de bucate personală.</value></data>
+  <data name="Hero_Title" xml:space="preserve"><value>Colecția ta de rețete, într-un singur loc.</value></data>
+  <data name="Hero_Text" xml:space="preserve"><value>Salvează rețete de pe web sau adaugă-le manual. Organizează-le și găsește-le ușor când ai nevoie de inspirație.</value></data>
+  <data name="How_Add_Title" xml:space="preserve"><value>Adaugă rețeta</value></data>
+  <data name="How_Add_Text" xml:space="preserve"><value>Introdu-o manual sau import-o folosind adresa paginii web.</value></data>
+  <data name="How_Organize_Title" xml:space="preserve"><value>Organizează colecția</value></data>
+  <data name="How_Organize_Text" xml:space="preserve"><value>Editează detaliile, adaugă notițe și folosește etichetele disponibile pentru a-ți organiza rețetele.</value></data>
+  <data name="How_Find_Title" xml:space="preserve"><value>Găsește rețeta</value></data>
+  <data name="How_Find_Text" xml:space="preserve"><value>Folosește căutarea pentru a găsi rapid rețeta de care ai nevoie.</value></data>
+  <data name="Feature_Details_Title" xml:space="preserve"><value>Păstrează toate detaliile</value></data>
+  <data name="Feature_Details_Text" xml:space="preserve"><value>Adaugă ingredientele, modul de preparare, notițele și sursa originală.</value></data>
+  <data name="Feature_Photos_Title" xml:space="preserve"><value>Adaugă fotografii</value></data>
+  <data name="Feature_Photos_Text" xml:space="preserve"><value>Păstrează alături de rețetă imaginile care îți sunt utile.</value></data>
+  <data name="Feature_Favorites_Title" xml:space="preserve"><value>Urmărește rețetele preferate</value></data>
+  <data name="Feature_Favorites_Text" xml:space="preserve"><value>Folosește etichetele pentru a vedea ce vrei să încerci, ce ai încercat și ce ai adăugat la favorite.</value></data>
+  <data name="Feature_Print_Title" xml:space="preserve"><value>Imprimă rețetele</value></data>
+  <data name="Feature_Print_Text" xml:space="preserve"><value>Pregătește o versiune simplă și clară pe care o poți imprima sau salva ca PDF.</value></data>
+  <data name="Feature_Backup_Title" xml:space="preserve"><value>Creează copii de siguranță</value></data>
+  <data name="Feature_Backup_Text" xml:space="preserve"><value>Exportă colecția și import-o din nou atunci când ai nevoie.</value></data>
+  <data name="Feature_Clipper_Title" xml:space="preserve"><value>Folosește Recipe Clipper</value></data>
+  <data name="Feature_Clipper_Text" xml:space="preserve"><value>Extrage o rețetă direct din pagina web pe care o vizitezi și verific-o înainte de a o păstra.</value></data>
+  <data name="About_Text1" xml:space="preserve"><value>Rețetele ajung adesea împrăștiate prin semne de carte, notițe, capturi de ecran și diferite site-uri. Carte de bucate a fost creată pentru a le aduce împreună într-un singur loc, simplu și ușor de folosit.</value></data>
+  <data name="About_Text2" xml:space="preserve"><value>Este colecția ta personală de rețete: un spațiu în care poți păstra preparatele pe care vrei să le încerci, rețetele preferate și toate detaliile de care ai nevoie atunci când gătești.</value></data>
+  <data name="About_Invitation" xml:space="preserve"><value>Începe propria colecție de rețete</value></data>
+  <data name="Settings_Title" xml:space="preserve"><value>Setări</value></data>
+  <data name="Settings_Description" xml:space="preserve"><value>Gestionează preferințele, datele salvate și opțiunile contului.</value></data>
+  <data name="Settings_Preferences" xml:space="preserve"><value>Preferințe</value></data>
+  <data name="Settings_Language_Title" xml:space="preserve"><value>Limbă</value></data>
+  <data name="Settings_Language_Description" xml:space="preserve"><value>Alege limba folosită în aplicație și în mesajele de e-mail ale contului.</value></data>
+  <data name="Settings_Language_Label" xml:space="preserve"><value>Limba preferată</value></data>
+  <data name="Settings_Save" xml:space="preserve"><value>Salvează preferința</value></data>
+  <data name="Settings_Security" xml:space="preserve"><value>Securitate</value></data>
+  <data name="Settings_GlobalSignOut_Title" xml:space="preserve"><value>Deconectează-te de pe toate dispozitivele</value></data>
+  <data name="Settings_GlobalSignOut_Description" xml:space="preserve"><value>Te deconectează din toate browserele, dispozitivele și extensiile de browser, inclusiv din sesiunea curentă.</value></data>
+  <data name="Settings_GlobalSignOut_Submit" xml:space="preserve"><value>Deconectează-te de pe toate dispozitivele</value></data>
+  <data name="Settings_GlobalSignOut_Confirmation" xml:space="preserve"><value>Ești sigur că vrei să te deconectezi de pe toate dispozitivele? Va trebui să te autentifici din nou pe fiecare dispozitiv, inclusiv pe acesta.</value></data>
+  <data name="Settings_GlobalSignOut_Submitting" xml:space="preserve"><value>Se deconectează…</value></data>
+  <data name="Settings_PasswordChange_Title" xml:space="preserve"><value>Schimbă parola</value></data>
+  <data name="Settings_PasswordChange_Description" xml:space="preserve"><value>Introdu parola curentă și alege o parolă nouă pentru contul tău.</value></data>
+  <data name="Settings_PasswordChange_CurrentPassword" xml:space="preserve"><value>Parola curentă</value></data>
+  <data name="Settings_PasswordChange_NewPassword" xml:space="preserve"><value>Parola nouă</value></data>
+  <data name="Settings_PasswordChange_ConfirmNewPassword" xml:space="preserve"><value>Confirmă parola nouă</value></data>
+  <data name="Settings_PasswordChange_Requirement" xml:space="preserve"><value>Parola nouă trebuie să aibă cel puțin 12 caractere.</value></data>
+  <data name="Settings_PasswordChange_Submit" xml:space="preserve"><value>Schimbă parola</value></data>
+  <data name="Settings_PasswordChange_Submitting" xml:space="preserve"><value>Se schimbă parola…</value></data>
+  <data name="Settings_PasswordChange_Success" xml:space="preserve"><value>Parola a fost schimbată.</value></data>
+  <data name="Settings_PasswordChange_NotificationWarning" xml:space="preserve"><value>Parola a fost schimbată, dar nu am putut trimite e-mailul de notificare.</value></data>
+  <data name="Settings_PasswordChange_Failed" xml:space="preserve"><value>Nu am putut schimba parola. Încearcă din nou.</value></data>
+  <data name="Settings_EmailChange_Title" xml:space="preserve"><value>Schimbă adresa de e-mail</value></data>
+  <data name="Settings_EmailChange_Description" xml:space="preserve"><value>Adresa actuală este {0}. Confirmă noua adresă prin e-mail.</value></data>
+  <data name="Settings_EmailChange_NewEmail" xml:space="preserve"><value>Adresă nouă de e-mail</value></data>
+  <data name="Settings_EmailChange_CurrentPassword" xml:space="preserve"><value>Parola curentă</value></data>
+  <data name="Settings_EmailChange_Submit" xml:space="preserve"><value>Trimite e-mailul de confirmare</value></data>
+  <data name="EmailChangePending_Title" xml:space="preserve"><value>Confirmă noua adresă de e-mail</value></data>
+  <data name="EmailChangePending_Description" xml:space="preserve"><value>Dacă solicitarea este validă, vei primi un mesaj la noua adresă. Adresa curentă rămâne activă până la confirmare.</value></data>
+  <data name="EmailChangePending_Resend" xml:space="preserve"><value>Retrimite mesajul de confirmare</value></data>
+  <data name="EmailChangeConfirm_Title" xml:space="preserve"><value>Confirmă schimbarea adresei de e-mail</value></data>
+  <data name="EmailChangeConfirm_Description" xml:space="preserve"><value>După confirmare vei fi deconectat și va trebui să te autentifici cu noua adresă.</value></data>
+  <data name="EmailChangeConfirm_Action" xml:space="preserve"><value>Confirmă schimbarea</value></data>
+  <data name="EmailChangeInvalid_Title" xml:space="preserve"><value>Link de confirmare invalid</value></data>
+  <data name="EmailChangeInvalid_Description" xml:space="preserve"><value>Acest link nu este valid, a fost deja folosit sau adresa nu mai este disponibilă.</value></data>
+  <data name="EmailChangeExpired_Title" xml:space="preserve"><value>Link de confirmare expirat</value></data>
+  <data name="EmailChangeExpired_Description" xml:space="preserve"><value>Solicită un nou mesaj de confirmare din setări.</value></data>
+  <data name="EmailChange_BackToSettings" xml:space="preserve"><value>Înapoi la setări</value></data>
+  <data name="EmailChangeCompleted_Title" xml:space="preserve"><value>Adresa de e-mail a fost schimbată</value></data>
+  <data name="EmailChangeCompleted_Description" xml:space="preserve"><value>Te-am deconectat pentru siguranță. Autentifică-te cu noua adresă de e-mail.</value></data>
+  <data name="EmailChangeCompleted_Login" xml:space="preserve"><value>Autentificare</value></data>
+  <data name="Culture_English" xml:space="preserve"><value>Engleză</value></data>
+  <data name="Culture_Romanian" xml:space="preserve"><value>Română</value></data>
+  <data name="Login_ForgotPassword" xml:space="preserve"><value>Ai uitat parola?</value></data>
+  <data name="ForgotPassword_Title" xml:space="preserve"><value>Resetează parola</value></data>
+  <data name="ForgotPassword_Description" xml:space="preserve"><value>Introdu adresa de e-mail a contului. Îți trimitem un link cu care alegi o parolă nouă.</value></data>
+  <data name="ForgotPassword_Action" xml:space="preserve"><value>Trimite linkul</value></data>
+  <data name="ForgotPasswordSent_Title" xml:space="preserve"><value>Verifică-ți e-mailul</value></data>
+  <data name="ForgotPasswordSent_Description" xml:space="preserve"><value>Dacă există un cont pentru această adresă, am trimis un link pentru resetarea parolei.</value></data>
+  <data name="ForgotPasswordSent_Hint" xml:space="preserve"><value>Linkul este valabil o oră și poate fi folosit o singură dată. Verifică și dosarul de spam.</value></data>
+  <data name="ResetPassword_Title" xml:space="preserve"><value>Alege o parolă nouă</value></data>
+  <data name="ResetPassword_Description" xml:space="preserve"><value>Parola nouă o înlocuiește pe cea veche. Vei fi deconectat de pe toate dispozitivele.</value></data>
+  <data name="ResetPassword_NewPassword" xml:space="preserve"><value>Parola nouă</value></data>
+  <data name="ResetPassword_Action" xml:space="preserve"><value>Salvează parola</value></data>
+  <data name="PasswordResetDone_Title" xml:space="preserve"><value>Parola a fost schimbată</value></data>
+  <data name="PasswordResetDone_Description" xml:space="preserve"><value>Acum te poți autentifica cu parola nouă.</value></data>
+  <data name="PasswordResetExpired_Title" xml:space="preserve"><value>Link de resetare expirat</value></data>
+  <data name="PasswordResetExpired_Description" xml:space="preserve"><value>Acest link de resetare a expirat. Poți cere unul nou.</value></data>
+  <data name="PasswordResetInvalid_Title" xml:space="preserve"><value>Link de resetare invalid</value></data>
+  <data name="PasswordResetInvalid_Description" xml:space="preserve"><value>Acest link nu este valid. Poate a fost deja folosit sau între timp ai cerut un link nou.</value></data>
+  <data name="PasswordReset_RequestNewLink" xml:space="preserve"><value>Cere un link nou</value></data>
+</root>
